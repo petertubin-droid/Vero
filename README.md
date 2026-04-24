@@ -1,0 +1,1 @@
+Fixed deployment - no vercel.json
